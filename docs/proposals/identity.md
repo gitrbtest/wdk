@@ -171,7 +171,7 @@ The forks and branches:
 - `@tetherto/wdk-wallet`: [gitrbtest/wdk-wallet, `feature/identity`](https://github.com/gitrbtest/wdk-wallet/tree/feature/identity)
 - `@tetherto/wdk`: [gitrbtest/wdk, `feature/identity`](https://github.com/gitrbtest/wdk/tree/feature/identity) (its
   `package.json` points at the `wdk-wallet` branch above, for this proposal only)
-- The Concordium implementation and demo: [gitrbtest/tether-wdk-concordium, `p2/22-wdk-first`](https://github.com/gitrbtest/tether-wdk-concordium/tree/p2/22-wdk-first),
+- The Concordium implementation and demo: [gitrbtest/tether-wdk-concordium, `wdk-wallet-and-identity`](https://github.com/gitrbtest/tether-wdk-concordium/tree/wdk-wallet-and-identity),
   in `identity/`
 
 To run the demo on testnet (Node.js 22; the repository's root holds the Concordium wallet module, which the demo uses
@@ -180,7 +180,7 @@ too, so both folders need installing):
 ```bash
 git clone https://github.com/gitrbtest/tether-wdk-concordium.git
 cd tether-wdk-concordium
-git checkout p2/22-wdk-first
+git checkout wdk-wallet-and-identity
 npm install                      # the Concordium wallet module (repository root)
 cd identity
 npm install                      # the identity package, with these WDK forks
