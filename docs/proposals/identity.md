@@ -19,6 +19,9 @@ WDK has no place for this today. This proposal adds one, alongside what exists, 
 - Two abstract base classes in `@tetherto/wdk-wallet`, **`IdentityManager`** and **`IdentityProtocol`**, plus
   **`IdentityError`** with chain-neutral reasons.
 
+If accepted, identity would be a new WDK module type, next to the wallet type: an identity manager at the wallet's level, and
+an identity protocol on accounts, as the protocol types are.
+
 All changes are additive: `registerWallet`, `registerProtocol`, the six protocol kinds and their types are unchanged.
 
 ## The problem
